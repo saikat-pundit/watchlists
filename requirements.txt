@@ -5,7 +5,7 @@ lxml>=5.3.0
 numpy>=1.24.0
 scipy>=1.10.0
 python-dotenv>=1.0.0
-tradingview-screener>=2.6.0
+tradingview-sdk
 PyYAML>=6.0
 pillow>=11.0.0
 gdown
